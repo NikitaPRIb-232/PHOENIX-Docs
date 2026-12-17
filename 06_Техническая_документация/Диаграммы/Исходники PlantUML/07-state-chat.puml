@@ -1,0 +1,28 @@
+@startuml
+!include style.iuml
+hide empty description
+skinparam nodesep 23
+skinparam ranksep 33
+skinparam defaultFontSize 19
+skinparam ArrowFontSize 17
+state "SETUP" as Setup
+Setup : обмен профилями
+state "READY" as Ready {
+  state "sending = false" as Idle
+  state "sending = true" as Sending
+  [*] --> Idle
+  Idle --> Sending : send [текст допустим]
+  Sending --> Idle : последний ответ GATT\n/ передать запись в хранилище
+  Sending : onDataSent [есть кадры] / отправить кадр
+}
+state "ENDED" as Ended
+Ended : последнее состояние собеседника
+[*] --> Setup
+Setup --> Ready : обмен профилями\n[профиль получен и\nзапись подтверждена]
+Setup --> Ended : ошибка, таймаут или разрыв\n[собеседник определён]
+Ready --> Ended : ошибка, таймаут или разрыв
+Setup --> [*] : снятие без\nстатуса ENDED
+Ready --> [*] : закрытие всех сессий
+Ended --> [*] : сброс состояния
+@enduml
+

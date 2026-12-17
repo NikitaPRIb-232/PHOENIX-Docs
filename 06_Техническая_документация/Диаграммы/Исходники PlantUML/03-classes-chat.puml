@@ -1,0 +1,46 @@
+@startuml
+!include style.iuml
+hide circle
+top to bottom direction
+class DirectChat {
+  - links : Map<Transport, Session>
+  - peers : Map<Int, Session>
+  + connect(address, peer)
+  + send(peerId, text) : Boolean
+  + close()
+}
+class "DirectChat.Session" as Session {
+  state : ChatState
+  identityWritten : Boolean
+  identityReceived : Boolean
+}
+class ChatFrames {
+  {static} MAX_BYTES = 1024
+  {static} encode(text) : List<byte[]>
+  accept(frame) : String?
+}
+class ChatState {
+  phase : ChatPhase
+  peer : UserProfile?
+  status : String
+  sending : Boolean
+}
+class UserProfile {
+  id : Int
+  name : String
+}
+class ChatMessage {
+  text : String
+  outgoing : Boolean
+}
+interface ChatMessageStore <<interface>> {
+  save(peer, message)
+}
+DirectChat "1" *-down- "0..8" Session
+DirectChat --> ChatMessageStore : store
+ChatMessageStore ..> ChatMessage : аргумент
+Session "1" *-left- "1" ChatFrames : incoming
+Session --> ChatState : state
+ChatState --> "0..1" UserProfile : peer
+@enduml
+

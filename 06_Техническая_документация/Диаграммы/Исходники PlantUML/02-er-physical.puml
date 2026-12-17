@@ -1,0 +1,38 @@
+@startuml
+!include style.iuml
+hide circle
+hide methods
+top to bottom direction
+skinparam nodesep 20
+skinparam ranksep 25
+package "SQLite · chat-history.db · схема 1" as SQL {
+  entity "messages" as Msg {
+    * id : INTEGER PRIMARY KEY
+    --
+    * peer_id : INTEGER NOT NULL
+    * peer_name : TEXT NOT NULL
+    * body : TEXT NOT NULL
+    * outgoing : INTEGER NOT NULL
+    --
+    INDEX messages_by_peer (peer_id, id)
+  }
+}
+package "SharedPreferences · локально на телефоне" as Settings {
+  entity "nearby_profile" as Profile {
+    id : Int
+    name : String
+  }
+  entity "scratch_onboarding" as Onboard {
+    onboarding_complete : Boolean
+  }
+  entity "demo_calendar" as Cal {
+    events : String (JSON)
+    --
+    day : Long
+    title, time, place : String
+  }
+  Profile -[hidden]right- Onboard
+  Onboard -[hidden]right- Cal
+}
+Msg -[hidden]down- Onboard
+@enduml

@@ -1,0 +1,39 @@
+@startuml
+!include style.iuml
+left to right direction
+hide empty description
+skinparam nodesep 24
+skinparam ArrowFontSize 17
+skinparam defaultFontSize 19
+skinparam ranksep 17
+state "Пуск" as Start <<choice>>
+state WELCOME
+state ABOUT
+state "Определение\nследующего шага" as Next <<choice>>
+state "Обязательное условие" as Need
+Need : BLUETOOTH / ENABLE_BLUETOOTH
+Need : LOCATION / ENABLE_LOCATION
+state "Отказ в разрешении" as Rejected
+state FAILED
+state NOTIFICATION
+state ALL_SET
+state COMPLETED
+[*] --> Start
+Start --> WELCOME : [первый запуск]
+Start --> Next : [повторный]
+WELCOME --> ABOUT : Продолжить
+ABOUT --> Next : Продолжить
+Next --> FAILED : [BLE недоступен]
+Next --> Need : [обязательный\nшаг]
+Next --> NOTIFICATION : [запрос уведомлений]
+Next --> ALL_SET : [первый запуск,\nзапрос не нужен]
+Next --> COMPLETED : [else]
+Need --> Next : условие\nвыполнено
+Need --> Rejected : отказ в обязательном\nразрешении
+Rejected --> Next : проверить\nразрешения
+NOTIFICATION --> ALL_SET : пропуск или\nответ Android
+ALL_SET --> COMPLETED : начать работу /\nсохранить флаг
+@enduml
+
+
+

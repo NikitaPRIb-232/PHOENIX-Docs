@@ -1,0 +1,23 @@
+@startuml
+!include style.iuml
+top to bottom direction
+skinparam defaultFontSize 19
+skinparam ArrowFontSize 17
+skinparam LegendFontSize 17
+actor "Пользователь\n[Человек]" as Person
+rectangle "PHOENIX [граница программной системы]" as Sys {
+  rectangle "**Android-приложение**\n[Контейнер · Kotlin, Compose]\n\nПоиск устройств, личный чат,\nлокальный календарь" as App #F3F3F3
+  database "**История**\n[Хранилище · SQLite]\n\nСообщения по peer_id" as History #FFFFFF
+  database "**Настройки**\n[Хранилище · SharedPreferences]\n\nПрофиль, запуск, события" as Prefs #FFFFFF
+  History -[hidden]right- Prefs
+}
+rectangle "**Android**\n[Внешняя программная система]" as OS
+Person --> App : открывает приложение
+App --> OS : Bluetooth и разрешения
+App --> History : читает и пишет
+App --> Prefs : читает и пишет
+legend bottom
+  Контейнер — приложение или хранилище
+  Оба хранилища находятся на телефоне
+endlegend
+@enduml

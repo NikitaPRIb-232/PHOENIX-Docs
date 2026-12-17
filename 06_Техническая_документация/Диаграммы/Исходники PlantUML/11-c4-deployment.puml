@@ -1,0 +1,25 @@
+@startuml
+!include style.iuml
+top to bottom direction
+skinparam nodesep 90
+skinparam ranksep 63
+node "Телефон A [устройство Android]" {
+  rectangle "**PHOENIX A**\n[Экземпляр Android-контейнера]\nKotlin, Compose" as AppA
+  database "**Данные A**\n[Локальные хранилища]\nSQLite, SharedPreferences" as DataA
+  AppA -down-> DataA : читает и пишет
+}
+node "Телефон B [устройство Android]" {
+  rectangle "**PHOENIX B**\n[Экземпляр Android-контейнера]\nKotlin, Compose" as AppB
+  database "**Данные B**\n[Локальные хранилища]\nSQLite, SharedPreferences" as DataB
+  AppB -down-> DataB : читает и пишет
+}
+AppA -right-> AppB : инициирует BLE GATT
+
+legend bottom
+  Рамка устройства — узел развёртывания
+  На каждом телефоне своя установка и локальные данные
+  GATT — профиль обмена данными Bluetooth
+endlegend
+@enduml
+
+

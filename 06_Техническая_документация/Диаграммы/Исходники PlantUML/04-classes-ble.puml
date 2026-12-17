@@ -1,0 +1,40 @@
+@startuml
+!include style.iuml
+hide circle
+top to bottom direction
+skinparam ranksep 24
+skinparam nodesep 24
+skinparam defaultFontSize 18
+skinparam ArrowFontSize 16
+class DirectChat
+interface LinkFactory <<interface>> {
+  start(listener, onIncoming, onFailure)
+  createClient(address, listener) : Transport
+  stop()
+}
+interface LinkListener <<interface>> {
+  onReady(source)
+  onDataReceived(source, bytes)
+  onDataSent(source)
+}
+class BleLinkFactory
+class ClientLinkManager
+class HostLinkManager
+class "HostLinkManager.ServerLink" as ServerLink
+interface Transport <<interface>> {
+  open()
+  write(bytes) : Boolean
+  close()
+}
+DirectChat --> LinkFactory : factory
+DirectChat --> LinkListener : listener
+BleLinkFactory .up.|> LinkFactory
+BleLinkFactory --> "0..1" HostLinkManager : хранит
+BleLinkFactory ..> ClientLinkManager : создаёт
+HostLinkManager "1" *-- "0..*" ServerLink
+ClientLinkManager ..|> Transport
+ServerLink ..|> Transport
+HostLinkManager ..> LinkListener : вызывает
+ClientLinkManager ..> LinkListener : вызывает
+@enduml
+

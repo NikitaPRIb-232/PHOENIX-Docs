@@ -1,0 +1,32 @@
+@startuml
+!include style.iuml
+top to bottom direction
+skinparam nodesep 18
+skinparam ranksep 28
+skinparam defaultFontSize 19
+skinparam ArrowFontSize 17
+skinparam LegendFontSize 17
+rectangle "Android-приложение PHOENIX [контейнер]" as App {
+  rectangle "**Экраны и навигация**\n[Компонент · Compose]\nПервый запуск и переписка" as UI
+  rectangle "**Состояние экранов**\n[Компонент · MainViewModel]\nДействия и доступность связи" as VM
+  rectangle "**Настройка приложения**\n[Компонент · Kotlin]\nРазрешения и готовность Android" as Init
+  rectangle "**Логика переписки**\n[Компонент · DirectChat]\nСессии и фрагменты" as Chat
+  rectangle "**BLE-транспорт**\n[Компонент · Kotlin, Android GATT]\nПоиск, объявления, обмен" as BLE
+  rectangle "**Доступ к данным**\n[Компонент · Kotlin, Android SDK]\nИстория и локальные настройки" as Data
+}
+database "**Локальные данные**\n[Хранилища · SQLite,\nSharedPreferences]" as Store
+UI --> VM : действия / состояние
+UI --> Data : читает историю,\nведёт календарь
+VM --> Init : шаги настройки
+VM --> Chat : открывает диалог
+VM --> BLE : включает поиск
+Init --> Data : сохраняет флаг
+Chat --> Data : передаёт текст на запись
+Chat --> BLE : запрашивает транспорт\n(LinkFactory)
+Data --> Store : чтение и запись
+legend bottom
+  Компоненты выполняются внутри Android-приложения
+  Стрелка показывает обращение или передачу данных
+endlegend
+@enduml
+

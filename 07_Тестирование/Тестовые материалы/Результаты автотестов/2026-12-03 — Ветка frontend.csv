@@ -1,0 +1,16 @@
+﻿Время запуска набора JUnit;Прогон;Класс;Тест;Результат
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.ExampleUnitTest;addition_isCorrect;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.meshMVP.transport.BleAdvertisementTest;serviceDataAndTxPowerFitLegacyScanResponse;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.meshMVP.transport.BleAdvertisementTest;unsignedIdentifiersAndLeadingZerosHaveStableNames;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.meshMVP.transport.BleAdvertisementTest;malformedAndUnknownVersionsAreNotPresentedAsPhoenixIdentity;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.meshMVP.transport.BleAdvertisementTest;wireFormatUsesVersionAndBigEndianIdentifier;Пройдено
+2026-12-03T17:27:35;Ветка frontend;com.example.scratched.meshMVP.transport.chat.ChatFramesTest;messagesRoundTripAtFrameAndSizeBoundaries;Пройдено
+2026-12-03T17:27:35;Ветка frontend;com.example.scratched.meshMVP.transport.chat.ChatFramesTest;rejectsMalformedOrOversizeMessages;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.NearbyPeopleTest;threePhonesSeeTwoDistinctPeopleAndRotationUpdatesTheAddress;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.NearbyPeopleTest;namesFitInALegacyAdvertisementAndSurviveTheHandshake;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.ui.PhoenixLayoutTest;portraitNetworkShowsVectorArtworkInBothThemes;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.ui.PhoenixLayoutTest;wideCalendarAndProfileAreUsableWithTheNavigationRail;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.ui.PhoenixLayoutTest;landscapeChatKeepsTheComposerAndAttachmentPreviewReachable;Пройдено
+2026-12-03T17:27:23;Ветка frontend;com.example.scratched.ui.PhoenixLayoutTest;narrowNetworkUsesTheRealPersonCallbackAndSavedChatList;Пройдено
+2026-12-03T17:27:35;Ветка frontend;com.example.scratched.ui.PhoenixNavigationTest;mainActivityOpensSavedMessagesFromTheRealDatabase;Пройдено
+2026-12-03T17:27:35;Ветка frontend;com.example.scratched.ui.PhoenixNavigationTest;onboardingStartsInLandscape;Пройдено

@@ -1,0 +1,28 @@
+<svg width="312" height="168" viewBox="0 0 312 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="84" cy="84" r="47.5" stroke="#DCE0EE"/>
+<circle cx="84" cy="84" r="31.5" stroke="#DCE0EE"/>
+<circle cx="84" cy="84" r="15.5" fill="white" stroke="#DCE0EE"/>
+<path d="M76 76L48 52" stroke-width="1.5" stroke="#5958D9"/>
+<path d="M76 76L104 48" stroke-width="1.5" stroke="#5958D9"/>
+<path d="M104 48V96" stroke-width="1.5" stroke="#5958D9"/>
+<path d="M104 96L56 108" stroke-width="1.5" stroke="#5958D9"/>
+<rect x="68" y="68" width="32" height="32" rx="16" fill="#5958D9"/>
+<path d="M87.3976 79.2015C88.296 80.4749 88.8006 82.2008 88.8006 84.0001C88.8006 85.7995 88.296 87.5253 87.3976 88.7988M89.6601 76C91.1584 78.1226 92 80.9999 92 84C92 87.0001 91.1584 89.8774 89.6601 92M78.3399 92C76.8416 89.8774 76 87.0001 76 84C76 80.9999 76.8416 78.1226 78.3399 76M80.6022 88.7988C79.7038 87.5253 79.1992 85.7995 79.1992 84.0001C79.1992 82.2008 79.7038 80.4749 80.6022 79.2015M85.6 84.0004C85.6 85.2508 84.8836 86.2645 84 86.2645C83.1163 86.2645 82.4 85.2508 82.4 84.0004C82.4 82.75 83.1163 81.7364 84 81.7364C84.8836 81.7364 85.6 82.75 85.6 84.0004Z" stroke-width="1.8" stroke-linecap="round" stroke="white"/>
+<circle cx="48" cy="52" r="3" fill="#188568" stroke-width="2" stroke="white"/>
+<circle cx="120" cy="48" r="3" fill="#188568" stroke-width="2" stroke="white"/>
+<circle cx="120" cy="120" r="3" fill="#188568" stroke-width="2" stroke="white"/>
+<circle cx="56" cy="120" r="3" fill="#188568" stroke-width="2" stroke="white"/>
+<circle cx="228" cy="84" r="47.5" stroke="#3A3D57"/>
+<circle cx="228" cy="84" r="31.5" stroke="#3A3D57"/>
+<circle cx="228" cy="84" r="15.5" fill="#292C43" stroke="#3A3D57"/>
+<path d="M220 76L192 52" stroke-width="1.5" stroke="#734FFF"/>
+<path d="M220 76L248 48" stroke-width="1.5" stroke="#734FFF"/>
+<path d="M248 48V96" stroke-width="1.5" stroke="#734FFF"/>
+<path d="M248 96L200 108" stroke-width="1.5" stroke="#734FFF"/>
+<rect x="212" y="68" width="32" height="32" rx="16" fill="#734FFF"/>
+<path d="M231.398 79.2015C232.296 80.4749 232.801 82.2008 232.801 84.0001C232.801 85.7995 232.296 87.5253 231.398 88.7988M233.66 76C235.158 78.1226 236 80.9999 236 84C236 87.0001 235.158 89.8774 233.66 92M222.34 92C220.842 89.8774 220 87.0001 220 84C220 80.9999 220.842 78.1226 222.34 76M224.602 88.7988C223.704 87.5253 223.199 85.7995 223.199 84.0001C223.199 82.2008 223.704 80.4749 224.602 79.2015M229.6 84.0004C229.6 85.2508 228.884 86.2645 228 86.2645C227.116 86.2645 226.4 85.2508 226.4 84.0004C226.4 82.75 227.116 81.7364 228 81.7364C228.884 81.7364 229.6 82.75 229.6 84.0004Z" stroke-width="1.8" stroke-linecap="round" stroke="white"/>
+<circle cx="192" cy="52" r="3" fill="#42D9A0" stroke-width="2" stroke="white"/>
+<circle cx="264" cy="48" r="3" fill="#42D9A0" stroke-width="2" stroke="white"/>
+<circle cx="264" cy="120" r="3" fill="#42D9A0" stroke-width="2" stroke="white"/>
+<circle cx="200" cy="120" r="3" fill="#42D9A0" stroke-width="2" stroke="white"/>
+</svg>

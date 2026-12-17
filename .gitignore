@@ -1,0 +1,24 @@
+# Локальные сборки для демонстрации
+*.apk
+*.aab
+
+# Временные файлы офисных приложений
+~$*
+.~lock.*#
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Локальные настройки Android Studio и ключи подписи
+**/local.properties
+**/.idea/
+**/.gradle/
+**/.kotlin/
+**/build/
+*.keystore
+*.jks
+*.pem
+*.p12
+.env
+.env.*

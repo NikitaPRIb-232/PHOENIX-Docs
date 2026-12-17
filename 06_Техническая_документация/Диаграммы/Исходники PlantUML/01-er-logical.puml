@@ -1,0 +1,24 @@
+@startuml
+!include style.iuml
+hide circle
+hide methods
+left to right direction
+entity "Собеседник из истории" as Peer {
+  * peer_id : Int <<логический ключ>>
+  --
+  * последнее известное имя
+}
+entity "Сообщение" as Message {
+  * id : INTEGER <<первичный ключ>>
+  --
+  * peer_id : INTEGER
+  * peer_name : TEXT
+  * body : TEXT
+  * outgoing : INTEGER
+}
+Peer ||--|{ Message : история по peer_id
+legend bottom
+  ||    один собеседник для сообщения
+  |{    одно или более сообщений в сохранённой истории
+endlegend
+@enduml

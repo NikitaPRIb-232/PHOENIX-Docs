@@ -1,0 +1,17 @@
+@startuml
+!include style.iuml
+top to bottom direction
+actor "Пользователь A\n[Человек]" as A
+actor "Пользователь B\n[Человек]" as B
+rectangle "**PHOENIX**\n[Программная система]\n\nПрямой обмен текстом по BLE,\nистория и локальный календарь" as Sys #F1F1F1
+rectangle "**Android**\n[Внешняя программная система]\n\nBluetooth и разрешения" as Platform #FFFFFF
+A --> Sys : находит собеседника,\nпишет и читает
+B --> Sys : пишет и читает
+Sys --> Platform : использует системные API
+legend bottom
+  Прямоугольник — программная система
+  Стрелка — действие или использование API
+  BLE — Bluetooth Low Energy
+endlegend
+@enduml
+

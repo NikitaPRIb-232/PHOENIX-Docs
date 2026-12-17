@@ -1,0 +1,38 @@
+@startuml
+!include style.iuml
+top to bottom direction
+skinparam ranksep 21
+skinparam nodesep 25
+actor "Пользователь A" as A
+actor "Собеседник B" as B
+actor "Android" as OS <<система>>
+rectangle "PHOENIX 1.1.1" {
+  usecase "UC01 · Начальная настройка" as Init
+  usecase "UC02 · Поиск устройств рядом" as Scan
+  usecase "UC03 · Открытие прямого диалога" as Connect
+  usecase "UC04 · Обмен текстом" as Chat
+  usecase "UC05 · Чтение сохранённой истории" as History
+  usecase "UC06 · Изменение имени" as Profile
+  usecase "UC07 · Событие в календаре" as Calendar
+  usecase "UC08 · Переключение темы" as Theme
+  Init -[hidden]down- Scan
+  Scan -[hidden]down- Connect
+  Connect -[hidden]down- Chat
+  Chat -[hidden]down- History
+  History -[hidden]down- Profile
+  Profile -[hidden]down- Calendar
+  Calendar -[hidden]down- Theme
+}
+A -right- Chat
+A -[norank]- Init
+A -[norank]- Scan
+A -[norank]- Connect
+A -[norank]- History
+A -[norank]- Profile
+A -[norank]- Calendar
+A -[norank]- Theme
+Init -right- OS
+B -right- Chat
+@enduml
+
+
