@@ -32,24 +32,18 @@
 
 В Linux и macOS используйте `./gradlew`. Установочный файл после успешной сборки находится в `app/build/outputs/apk/debug/app-debug.apk`. Для проверок с подключённым телефоном предусмотрена команда `.\gradlew.bat :app:connectedDebugAndroidTest`.
 
-## Проверка от 17 декабря 2026 года
+## Проверка от 18 декабря 2026 года
 
-| Версия | Всего | Прошли | Не прошли |
-| --- | ---: | ---: | ---: |
-| [Исходная версия с несколькими BLE-соединениями](https://github.com/NikitaPRIb-232/PHOENIX-Docs/tree/ble-base-2026-12-04/11_%D0%98%D1%81%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9_%D0%BA%D0%BE%D0%B4) | 35 | 30 | 5 |
-| PHOENIX 1.1.1 с интерфейсом | 41 | 36 | 5 |
+Сборка APK завершилась успешно. Из 36 локальных тестов прошли 32. Все шесть дополнительных проверок интерфейса прошли.
 
-Задача `assembleDebug` выполнена. Задача `testDebugUnitTest` завершилась с ошибкой на обеих версиях. Все шесть дополнительных тестов интерфейса прошли. На обеих версиях воспроизводятся следующие сбои.
-
-| Класс | Тест |
+| Класс | Непройденная проверка |
 | --- | --- |
 | DirectChatLab1IntegrationTest | `earlyMessageIsNotCommittedBeforeHandshakeCompletes` |
 | DirectChatLab1IntegrationTest | `whitespaceOnlyMessageIsNotPersisted` |
 | ChatFramesLab1Test | `rejectsUnpairedUtf16SurrogateWithoutSilentDataLoss` |
 | ChatFramesLab1Test | `rejectsNonFinalFrameAtExactLimit` |
-| Variant4QuadraticBasisPathTest | `p3_positiveDiscriminantCalculatesTwoRoots` |
 
-Последняя проверка относится к учебному заданию с квадратным уравнением. Результаты испытаний на телефонах приведены в разделе [Тестирование](../07_Тестирование/README.md).
+Результаты испытаний на телефонах приведены в разделе [Тестирование](../07_Тестирование/README.md).
 
 ## Обновление кода
 

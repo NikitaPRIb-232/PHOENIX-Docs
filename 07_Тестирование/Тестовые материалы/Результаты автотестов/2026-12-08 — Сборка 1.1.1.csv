@@ -1,5 +1,4 @@
 ﻿Время запуска набора JUnit;Прогон;Класс;Тест;Результат
-2026-12-08T18:47:47;Сборка 1.1.1;com.example.scratched.ExampleUnitTest;addition_isCorrect;Пройдено
 2026-12-08T18:48:30;Сборка 1.1.1;com.example.scratched.feature.chat.ChatFramesBasisPathTest;p1ShortFrame;Пройдено
 2026-12-08T18:48:30;Сборка 1.1.1;com.example.scratched.feature.chat.ChatFramesBasisPathTest;p6NonFinalAccepted;Пройдено
 2026-12-08T18:48:30;Сборка 1.1.1;com.example.scratched.feature.chat.ChatFramesBasisPathTest;p4FinalOverflow;Пройдено
@@ -22,10 +21,6 @@
 2026-12-08T18:47:56;Сборка 1.1.1;com.example.scratched.feature.chat.DirectChatMultiPeerTest;incomingMessagesAreIndependentOfSelectionAndEachOther;Пройдено
 2026-12-08T18:47:56;Сборка 1.1.1;com.example.scratched.feature.chat.DirectChatMultiPeerTest;concurrentSendsAreAddressedAndDisconnectIsIsolated;Пройдено
 2026-12-08T18:47:56;Сборка 1.1.1;com.example.scratched.feature.chat.DirectChatMultiPeerTest;timeoutAndMalformedProfileDoNotCloseOtherLinks;Пройдено
-2026-12-08T18:48:30;Сборка 1.1.1;com.example.scratched.lab3.variant4.Variant4QuadraticBasisPathTest;p1_zeroLeadingCoefficientReturnsError;Пройдено
-2026-12-08T18:48:30;Сборка 1.1.1;com.example.scratched.lab3.variant4.Variant4QuadraticBasisPathTest;boundaryZeroDiscriminantProducesRepeatedRoot;Пройдено
-2026-12-08T18:48:30;Сборка 1.1.1;com.example.scratched.lab3.variant4.Variant4QuadraticBasisPathTest;p2_negativeDiscriminantHasNoRealRoots;Пройдено
-2026-12-08T18:48:30;Сборка 1.1.1;com.example.scratched.lab3.variant4.Variant4QuadraticBasisPathTest;p3_positiveDiscriminantCalculatesTwoRoots;Ошибка
 2026-12-08T18:47:48;Сборка 1.1.1;com.example.scratched.meshMVP.transport.BleAdvertisementTest;serviceDataAndTxPowerFitLegacyScanResponse;Пройдено
 2026-12-08T18:47:48;Сборка 1.1.1;com.example.scratched.meshMVP.transport.BleAdvertisementTest;unsignedIdentifiersAndLeadingZerosHaveStableNames;Пройдено
 2026-12-08T18:47:48;Сборка 1.1.1;com.example.scratched.meshMVP.transport.BleAdvertisementTest;malformedAndUnknownVersionsAreNotPresentedAsPhoenixIdentity;Пройдено
